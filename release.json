@@ -15,7 +15,7 @@
   "patch": {
     "format": "BPS",
     "filename": "Prohibited-Entry-0.77.bps",
-    "url": null,
+    "url": "./Prohibited-Entry-0.77.bps",
     "sizeBytes": 21767498,
     "sha256": "e9babf21433743bc6fedcb47dc583c6886838a6f1f572631fd4edf29e83ab42b"
   },
@@ -26,6 +26,5 @@
     "sha256": "da10db28490111674b7128847c7d17741a3e7e7b437d0d5777bd357131dcf791",
     "crc32": "f28009f6"
   },
-  "outputFilename": "Prohibited-Entry-0.77.z64",
-  "releaseStatus": "private-preview"
+  "outputFilename": "Prohibited-Entry-0.77.z64"
 }
