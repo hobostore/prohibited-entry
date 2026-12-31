@@ -1,0 +1,31 @@
+{
+  "name": "Prohibited Entry",
+  "version": "0.77",
+  "channel": "alpha",
+  "platform": "Nintendo 64",
+  "source": {
+    "title": "WWF No Mercy (USA) (Rev 1)",
+    "format": "z64",
+    "byteOrder": "big-endian",
+    "sha1": "91cee3d096f4a76644d8b35b9aead6448909abd1",
+    "sizeBytes": 33554432,
+    "sha256": "fc561fce443010b114cc8ea41226772b7b2a2d33055be163fad91ac9c3b096cb",
+    "crc32": "baceea13"
+  },
+  "patch": {
+    "format": "BPS",
+    "filename": "Prohibited-Entry-0.77.bps",
+    "url": null,
+    "sizeBytes": 21767498,
+    "sha256": "e9babf21433743bc6fedcb47dc583c6886838a6f1f572631fd4edf29e83ab42b"
+  },
+  "target": {
+    "format": "z64",
+    "byteOrder": "big-endian",
+    "sizeBytes": 67108864,
+    "sha256": "da10db28490111674b7128847c7d17741a3e7e7b437d0d5777bd357131dcf791",
+    "crc32": "f28009f6"
+  },
+  "outputFilename": "Prohibited-Entry-0.77.z64",
+  "releaseStatus": "private-preview"
+}

@@ -4,10 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Prohibited Entry — an independent fan-made WWF No Mercy mod for the Nintendo 64. Alpha release coming soon.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; worker-src 'self'; connect-src 'self'; img-src 'self'; style-src 'self'; form-action 'none'; base-uri 'self'; object-src 'none'">
 <meta name="theme-color" content="#0b0b0b">
 <title>PROHIBITED ENTRY :: Downloads</title>
 <link rel="icon" href="logo.png" type="image/png">
 <link rel="stylesheet" href="style.css">
+<script type="module" src="patcher.mjs"></script>
 </head>
 <body>
 <div class="shell">
@@ -22,7 +24,25 @@
    <section class="box"><h2 class="bar">Site status</h2><div class="content small">The project is in active development. Check back for news on the first public alpha.</div></section>
   </aside>
   <main class="main">
-   <section class="box" id="download"><h2 class="bar">Downloads // N64</h2><div class="content"><div class="notice"><div class="download-title">Prohibited Entry (Alpha Release)</div><button class="coming" type="button" disabled aria-label="Download coming soon">COMING SOON</button><p>Public N64 release not available yet. Check back here for the release and installation instructions.</p></div></div></section>
+   <section class="box" id="download"><h2 class="bar">Downloads // N64</h2><div class="content"><div class="notice"><div class="download-title">Prohibited Entry (Alpha Release)</div><button class="coming" type="button" disabled aria-label="Download coming soon">COMING SOON</button><p>Public patch download is not available yet. The browser patcher below is ready for testers with a copy of the release patch.</p></div></div></section>
+   <section class="box" id="patcher">
+    <h2 class="bar">ROM patcher // N64</h2>
+    <div class="content">
+     <h1>Patch your <span>ROM</span></h1>
+     <p class="patcher-intro">Apply Prohibited Entry to your own clean N64 game backup. Everything happens on your device. Your ROM is never uploaded.</p>
+     <form id="patch-form">
+      <div class="patch-step"><label for="rom-file"><strong>01 // Choose clean ROM</strong></label><p class="small">WWF No Mercy (USA) (Rev 1) · big-endian .z64 · 32 MiB</p><input id="rom-file" type="file" accept=".z64,application/octet-stream" required></div>
+      <div class="patch-step" id="local-patch"><label for="patch-file"><strong>02 // Choose patch</strong></label><p class="small" id="patch-details">Prohibited Entry 0.77 Alpha · extracted .bps file</p><input id="patch-file" type="file" accept=".bps,application/octet-stream" required></div>
+      <div class="patch-step" id="hosted-patch" hidden><strong>02 // Official patch</strong><p class="small">Selected release patch downloads automatically.</p></div>
+      <button class="patch-button" id="apply-patch" type="submit" disabled>03 // APPLY PATCH</button>
+      <progress id="patch-progress" value="0" max="100" aria-label="Patching progress"></progress>
+      <p id="patch-status" role="status" aria-live="polite">Loading release information…</p>
+      <a id="save-rom" class="patch-button" hidden download>04 // DOWNLOAD PATCHED ROM</a>
+     </form>
+     <noscript><p>JavaScript is required to apply the patch in your browser.</p></noscript>
+     <p class="small patch-note">The output is a separate 64 MiB .z64 file. Keep your original and saves. Enable Expansion Pak (8 MiB RDRAM) for this mod. Start from a clean backup every time you update.</p>
+    </div>
+   </section>
   </main>
  </div>
  <footer class="footer"><strong>PROHIBITED ENTRY // N64</strong><br>Fan project • Established 2026 • <a href="#home">Back to top</a></footer>
