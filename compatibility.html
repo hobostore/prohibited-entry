@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Prohibited Entry — an independent fan-made WWF No Mercy mod for the Nintendo 64. N64 setup, emulator configuration, known issues and verification for public Alpha 0.95.">
+<meta name="theme-color" content="#0b0b0b">
+<title>PROHIBITED ENTRY :: Setup and compatibility</title>
+<link rel="icon" href="logo.png" type="image/png">
+<script src="theme.js"></script>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="release-version.mjs"></script>
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="layout.css">
+<link rel="stylesheet" href="guides.css">
+</head>
+<body>
+<div class="shell">
+ <div class="topline"></div>
+ <div class="masthead"><span>PROHIBITED ENTRY // N64</span><span data-release-label>CHECKING VERSION…</span></div>
+ <header id="home"><img src="logo.png" alt="Prohibited Entry" width="1200" height="471"><p class="subtitle">The Nintendo 64 wrestling mod</p></header>
+ <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="features.html" aria-current="location">Game info</a><a href="downloads.html">Downloads</a><a href="gameshark.html">GameShark</a><a href="changelog.html">Changelog</a><a href="about.html">About</a></nav>
+ <div class="theme-toolbar"><div class="socials-compact" id="socials"><span>Socials:</span> <a href="https://x.com/TheftMachineMod" title="Follow for project news and release updates">@TheftMachineMod</a></div><div class="theme-picker"><label for="site-theme">Site theme</label><select id="site-theme" name="site-theme" aria-label="Site colour theme"><option value="red">Original red</option><option value="blue">Blue</option><option value="pink">Pink</option><option value="white">White</option><option value="green">Green</option></select></div></div>
+ <div class="layout">
+  <main class="main guide-main" data-release-home>
+<div class="guide-nav" aria-label="Game info pages"><a href="features.html">Features</a><a href="match-guide.html">Match guide</a><a href="compatibility.html" aria-current="page">Setup &amp; compatibility</a><a href="gallery.html">Gallery</a></div>
+<section class="box guide-box"><h2 class="bar">Player setup // N64 0.95</h2><div class="content"><div class="dateline">03 JAN 2027 // PUBLIC ALPHA 0.95</div><h1>Setup &amp; <span>compatibility</span></h1><p>Get started with the recommended emulator settings, learn which setups have been tested and troubleshoot common problems.</p><p class="guide-notice"><strong>Important:</strong> this guide is based on public Alpha 0.95. An Expansion Pak or 8 MiB of emulated RDRAM is required. No physical console or flashcart was tested for this guide.</p><div class="guide-jumps" aria-label="Jump to section"><a href="#get-started">Installation</a><a href="#emulator-setup">Emulators</a><a href="#project64-and-other-systems">Project64</a><a href="#n64-and-flashcarts">N64 &amp; carts</a><a href="#troubleshooting">Troubleshooting</a><a href="#verification">Testing evidence</a><a href="#file-checks">File checks</a></div></div></section>
+<section class="box guide-box" id="get-started"><h2 class="bar">Get started</h2><div class="content"><p>You need a clean <strong>WWF No Mercy (USA) (Rev 1)</strong> backup
+in big-endian <code>.z64</code> format and an <strong>Expansion
+Pak</strong> or <strong>8 MiB total RDRAM</strong> in your emulator.
+Keep your original backup and make a separate copy of your saves before
+updating.</p>
+<ol type="1">
+<li>Open the <a href="downloads.html">official
+ROM patcher</a> with JavaScript enabled. Check <strong>Current
+Version</strong>. These instructions and screenshots cover <strong>0.95
+Alpha</strong>. The live page follows the latest release.</li>
+<li>Under <strong>Choose clean ROM</strong>, select the extracted
+<strong>32 MiB</strong> file. Its SHA-1 must be
+<code>91cee3d096f4a76644d8b35b9aead6448909abd1</code>. Start fresh even
+if you already have an older version of Prohibited Entry.</li>
+<li>Let <strong>Official patch</strong> load automatically. If you see
+<strong>Choose patch</strong>, select the extracted
+<code>Prohibited-Entry-0.95.bps</code> if the version shown is 0.95.
+Keep the patch and version together. If the site has moved on, use its
+current instructions for that version.</li>
+<li>Select <strong>Apply Patch</strong>. The patcher works on your
+device. After verification, select <strong>Download Patched
+ROM</strong>. The output for this release is
+<code>Prohibited-Entry-0.95.z64</code>, <strong>64 MiB</strong>. <a href="#file-checks">Check the hashes</a> if you're unsure.</li>
+<li>Open the new <code>.z64</code> with <a href="#setup-and-compatibility">one of the setups below</a>. Start from
+power-on. Pick <strong>Multi Play → Exhibition</strong> to see the
+custom matches. To try the truck first, press <strong>Up</strong> once
+from <strong>Single Match</strong>, then <strong>A</strong>.</li>
+</ol>
+</div></section>
+<section class="box guide-box" id="setup-and-compatibility"><h2 class="bar">Setup and compatibility</h2><div class="content"><p><strong>Start with Mupen64Plus-Next.</strong> It had the widest test
+coverage for 0.95. The three emulator checks below used Linux x86-64 and
+libretro cores with scripted controller input. A core is the part that
+runs the game. A frontend such as RetroArch supplies the menus and
+controller mapping. Frontend menus, audio latency and other operating
+systems were outside these checks.</p>
+<section id="emulator-setup" class="level3">
+<h3>Emulator setup</h3>
+<ol type="1">
+<li>Install or select the named N64 core in your frontend. In RetroArch,
+use <strong>Load Core</strong>, then <strong>Load Content</strong> to
+open the uncompressed <code>.z64</code>. Use the core's options for the
+settings below. Names vary by frontend.</li>
+<li>Enable the Expansion Pak. If the option reads <strong>Disable
+Expansion Pak</strong> or <strong>Force Disable Extra Memory</strong>,
+set it to <strong>Off</strong>. Check for a game-specific 4 MiB
+override. Keep the game at stock speed and save detection on Auto. If
+detection is wrong, select <strong>FlashRAM</strong>.</li>
+<li>Assign a standard N64 controller to port 1 and one to each
+additional human player. Map the D-pad, stick, A, B, Start, L, R, Z and
+<strong>all four C buttons</strong>. Check that you can hold
+<strong>Right + C-Up</strong> and <strong>L + Z</strong> without opening
+a frontend shortcut. Leave turbo off.</li>
+<li>Save the options for this game, close the content and reopen it.
+Skip loading old emulator states. Check movement, a grapple and a pin in
+a singles match before trying 4v4. For a first save check, use an
+in-game save, close normally, relaunch and try
+<strong>Continue</strong>.</li>
+</ol>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable guide table"><table class="guide-table guide-wide">
+<thead>
+<tr class="header">
+<th scope="col">Core and evidence</th>
+<th scope="col">Settings used for this build</th>
+<th scope="col">What ran</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Mupen64Plus-Next</strong> 3.0, revision <code>8623e49</code>
+· tested on 0.95</td>
+<td>8 MiB, dynamic recompiler, GLideN64 graphics with OpenGL, HLE RSP,
+4:3 at 320 × 240, framebuffer emulation on, threaded renderer off, frame
+duping on. Independent C-button mapping was enabled.</td>
+<td>All ten custom Exhibition entries, eligible event matches, selected
+finishes, multiple controller layouts, roster and belt menus, Universe
+and the full screenshot gallery.</td>
+</tr>
+<tr class="even">
+<td><strong>ParaLLEl N64</strong> 1.0, revision <code>fa244e4</code> ·
+short 0.95 test</td>
+<td>Allow Large ROMs on, extra memory available, dynamic recompiler,
+Angrylion graphics, cxd4 RSP, 320 × 240. Ports 1 and 2 used no
+accessory.</td>
+<td>Cold boot into Double Ring 4v4 via quick setup. All four additional
+wrestlers kept updating and drawing after the bell. Only the opening was
+checked.</td>
+</tr>
+<tr class="odd">
+<td><strong>n64emu</strong> · short 0.95 test</td>
+<td>Expansion Pak on, cycle timing on, CPU and rendering at 1×, LLE RSP,
+software RDP, normal VI filtering. Leave Ignore TLB Exceptions off.</td>
+<td>Test vs Triple H with Trish, Stephanie and the referee. Skipped
+entrances and sampled 1,200 video interrupts, about 20 seconds of game
+time. Frame pacing varied.</td>
+</tr>
+</tbody>
+</table>
+</div><p>The last two checks establish that play started and continued for the
+sample. They don't establish full-speed play, a complete match, save
+support or a physical N64 result. <strong>ParaLLEl N64</strong> is a
+separate core. Choosing a similarly named graphics plugin inside another
+core changes the setup.</p>
+</section>
+<section id="project64-and-other-systems" class="level3">
+<h3>Project64 and other systems</h3>
+<p><strong>Project64 defaults remain unverified for 0.95.</strong> If
+you try it, check 8 MB RDRAM and FlashRAM in the game's own settings,
+open the complete path to the patched file, focus the game window and
+leave the limiter on. Older per-game settings use different ROM
+identifiers.</p>
+<p>An earlier <strong>community test</strong> got past a black screen on
+a GPU-less Linux system using Wine 10, Xvfb and 32-bit Project64 3.0.1
+build 5664. These are fallback settings for that specific
+environment.</p>
+<ol type="1">
+<li>Disable <strong>Pause emulation when window is not active</strong>
+and focus the emulator window.</li>
+<li>Select <strong>Angrylion RDP Plus v1.6-32</strong>,
+<strong>Project64 RSP 3.0.1</strong> with graphics and audio HLE off,
+<strong>Jabo DirectSound 1.7</strong> and the default Project64 input
+plugin.</li>
+<li>Restart and check the settings were saved. If Angrylion asks for
+graphics HLE to be disabled, recheck the RSP and per-game options. Test
+a normal singles match first.</li>
+</ol>
+<p>That report used an earlier build. It does not confirm 0.95 on
+Windows or with Project64's default plugins. <strong>Standalone
+Mupen64Plus</strong>, <strong>Rosalie's Mupen GUI on Steam Deck</strong>
+and other unlisted emulator or device combinations have no direct 0.95
+test here. A Steam Deck player reported severe slowdown in Trios with
+the referee and some slowdown in Double Ring on an earlier alpha.</p>
+</section>
+<section id="n64-and-flashcarts" class="level3">
+<h3>N64 and flashcarts</h3>
+<p><strong>No physical console or flashcart was tested for this
+guide.</strong> A player reported slowdown on a real N64 in Test vs
+Triple H with Stephanie at ringside. The exact build and cart were
+unconfirmed. The n64emu sample above used two managers, so the two
+situations differ.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable guide table"><table class="guide-table">
+<thead>
+<tr class="header">
+<th scope="col">Hardware</th>
+<th scope="col">Evidence for this release</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Original N64 with Expansion Pak</td>
+<td>Required memory configuration. No direct 0.95 hardware result.</td>
+</tr>
+<tr class="even">
+<td>N64 with Jumper Pak only</td>
+<td>Below the 8 MiB requirement. A Controller Pak is a save accessory
+and cannot add system RAM.</td>
+</tr>
+<tr class="odd">
+<td>SummerCart64</td>
+<td>Freezes have been reported. No confirmed fix or verified firmware
+combination for 0.95.</td>
+</tr>
+<tr class="even">
+<td>EverDrive-64 models, 64drive and other carts</td>
+<td>Untested. Check the exact model, firmware and save support before
+relying on it.</td>
+</tr>
+</tbody>
+</table>
+</div><p>If you choose to test a cart, use this checklist.</p>
+<ol type="1">
+<li>With the console powered off, check that the <strong>Expansion
+Pak</strong> is installed. Follow the console and cart
+instructions.</li>
+<li>Back up the cart's save files. Check its documentation for support
+for a <strong>64 MiB USA/NTSC image</strong> and
+<strong>FlashRAM</strong>. Copy the extracted patched <code>.z64</code>
+to the cart's game folder as directed by its menu.</li>
+<li>Select the file. Check save detection, especially if you see the
+original internal game name. Use an appropriate region and video setup
+for the console and display.</li>
+<li>Test a singles match first. Save in the game and follow the cart's
+save or reset procedure. Wait for writes to finish before powering down.
+Reopen the game and check the save before starting a long
+tournament.</li>
+</ol>
+</section>
+</div></section>
+<section class="box guide-box" id="troubleshooting"><h2 class="bar">Troubleshooting</h2><div class="content"><section id="verified-checks-and-fixes" class="level3">
+<h3>Verified checks and fixes</h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable guide table"><table class="guide-table">
+<thead>
+<tr class="header">
+<th scope="col">Symptom</th>
+<th scope="col">What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Wrong ROM size, wrong revision or patch rejected</td>
+<td>Extract the <strong>32 MiB USA Rev 1</strong> source again and check
+its SHA-1. A renamed <code>.n64</code> or <code>.v64</code> still has
+the wrong byte order. A 64 MiB copy is already patched. Start from the
+verified source and matching BPS.</td>
+</tr>
+<tr class="even">
+<td>Emulator lists WWF No Mercy</td>
+<td>The public ROM retains that internal name. Check the output SHA-256
+and the Prohibited Entry menus before assuming the wrong file
+loaded.</td>
+</tr>
+<tr class="odd">
+<td>Only WWF appears after picking an added King of the Ring title</td>
+<td>Check you loaded 0.95 from a fresh boot. Press <strong>Z</strong> on
+Superstar Select. Selection was checked with all 24 added titles. Actual
+champions or already booked competitors can be unavailable.</td>
+</tr>
+<tr class="even">
+<td>The wrestler steps onto the middle strip and stops</td>
+<td>Hold the direction <strong>and C-Up</strong> until you reach the
+other mat. To fight in the middle, release as you step through.</td>
+</tr>
+<tr class="odd">
+<td>The ambulance defender keeps escaping</td>
+<td>Damage them first. At the back step, hold <strong>A</strong>, mash
+during the contest, then <strong>release</strong> and make a new
+<strong>A</strong> or <strong>C-Left</strong> press to close the
+doors.</td>
+</tr>
+<tr class="even">
+<td>The truck horn meter stalls</td>
+<td>Release the climb input, line up on the high deck, use <strong>Left
++ C-Up</strong>, then tap <strong>A</strong> or <strong>B</strong> with
+distinct releases. Holding the buttons won't ratchet the handle.</td>
+</tr>
+</tbody>
+</table>
+</div></section>
+<section id="open-issues-and-checks-to-try" class="level3">
+<h3>Open issues and checks to try</h3>
+<ul>
+<li><strong>Black screen or freeze.</strong> Check the output hash, 8
+MiB, active window and selected core. Cold boot without cheats, old save
+states or graphics overrides. Try the tested Mupen64Plus-Next profile
+before changing several settings at once. There is no confirmed
+universal fix for a black screen.</li>
+<li><strong>Slowdown.</strong> Double Ring 4v4 with both referees and
+matches with managers remain known trouble spots. Compare the same match
+with <strong>Referee → No</strong>, or try a singles bout without
+managers. This helps narrow down the cause. A speed improvement isn't
+guaranteed.</li>
+<li><strong>Save missing after updating.</strong> Keep the original
+safe. Check the save directory, core and file naming. Some frontends
+associate saves with the ROM filename. Use a copy in the new game's
+expected save location and format, then try the game's
+<strong>Continue</strong> option. Avoid loading newer tournament or
+event data in an older release.</li>
+<li><strong>Wrong portrait or odd limb textures.</strong> Occasional
+Universe portrait mix-ups and hand or knee glitches remain open. Record
+the promotion, wrestler, attire, arena and exact menu route.</li>
+<li><strong>Reporting a bug.</strong> Include your build and output
+hash, system, emulator/core and plugins or cart model and firmware,
+memory setting, save type, controller count, match, arena, teams,
+managers, referees and the shortest steps that reproduce it. A
+screenshot helps. Leave ROM files out of the report.</li>
+</ul>
+</section>
+</div></section>
+<section class="box guide-box" id="verification"><h2 class="bar">Verification</h2><div class="content"><p>The public <a href="release.json">release
+manifest</a> and <a href="changelog.html#v095">release
+history</a> identified <strong>0.95 Alpha</strong> at the time of
+testing. The game used for the checks and screenshots matched the
+published output SHA-256. A fresh rebuild from the corresponding source
+matched it byte for byte.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable guide table"><table class="guide-table">
+<thead>
+<tr class="header">
+<th scope="col">Check</th>
+<th scope="col">Evidence and limits</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Installation</td>
+<td>The 0.95 release checks used the browser patcher locally in Chromium
+and an independent RomPatcher.js application. Both produced identical
+output. Negative tests covered an altered revision byte, a one-bit
+change, incorrect byte order, truncation, already patched files and a
+corrupted patch.</td>
+</tr>
+<tr class="even">
+<td>Match access</td>
+<td>Mupen64Plus-Next ran all ten custom Exhibition selections. The nine
+eligible entries reached live play through each of Pay Per View, King of
+the Ring, Universe and suitable Championship chapters. The table records
+access at the bell. It does not imply every event, chapter or tournament
+was played to completion.</td>
+</tr>
+<tr class="odd">
+<td>Singles</td>
+<td>Checked the Cell door, climb, roof collapse and re-entry, wire,
+tacks, tubes, prop movement, table spots, rope tension, dragging, fire
+and corner knockdowns. Tested pin and submission decisions in the Cell,
+Bullrope and Inferno, plus Death Match pins outside the ring and the
+submission restriction.</td>
+</tr>
+<tr class="even">
+<td>Special finishes</td>
+<td>Checked ambulance roof movement, a throw, a dive, the health
+threshold, struggle, escape, door win and rematch. On the truck, tested
+climbing in both directions, interrupts, simultaneous attempts, a
+two-controller horn win and a CPU horn finish through to results.</td>
+</tr>
+<tr class="odd">
+<td>Teams and two rings</td>
+<td>Checked exits, re-entry and crossing both ways in all three Double
+Ring variants. Tested fighting on the strip, cross-ring hits from all
+four inside posts in 2v2, a dodge and an outside-corner control. Checked
+4v4 and Trios controller assignments, tags towards either partner on
+both teams, a Trios rematch and mode-specific rule flags.
+Four-controller checks covered assignments and the start of play. No
+full-season or performance claim follows from these checks.</td>
+</tr>
+<tr class="even">
+<td>Roster and titles</td>
+<td>The release tests checked all 24 extra title choices in King of the
+Ring and confirmed an entrant from another promotion. The gallery
+captures the Bonus and ECW rosters, AEW belt choice, title bouts and
+Universe on the verified build.</td>
+</tr>
+</tbody>
+</table>
+</div><p><strong>How the checks worked.</strong> Controller scripts drove the
+emulator. Some logic tests suppressed drawing or started from prepared
+positions, damage or table placements to isolate an interaction. The
+game handled the decisions. The 25 gallery frames come from fully
+rendered runs using controller inputs and CPU play. The guide also uses
+the matching code to check button masks and restrictions. For example,
+the ambulance roof dive was played with <strong>B</strong>. The
+alternate <strong>A</strong> dive and the <strong>A</strong> or
+<strong>C-Down</strong> push from an existing lockup were checked in
+code. Controller assignments and rule flags don't prove every possible
+finish or every wrestler combination.</p>
+<p>For status updates see <a href="changelog.html#known-issues">known
+issues</a>. For option names see <a href="https://docs.libretro.com/library/mupen64plus/">Mupen64Plus-Next</a>,
+<a href="https://docs.libretro.com/library/parallel_n64/">ParaLLEl
+N64</a> and <a href="https://docs.libretro.com/library/n64emu/">n64emu</a>. The <a href="https://menu.summercart64.dev/">SummerCart64 menu manual</a>
+covers operating the cart. These references describe the tools. The test
+results above apply only to the combinations listed.</p>
+<section id="file-checks" class="level3">
+<h3>File checks</h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable guide table"><table class="guide-table guide-wide">
+<thead>
+<tr class="header">
+<th scope="col">File</th>
+<th style="text-align: right;" scope="col">Exact bytes</th>
+<th scope="col">SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Clean USA Rev 1 <code>.z64</code></td>
+<td style="text-align: right;">33,554,432</td>
+<td><code>fc561fce443010b114cc8ea41226772b7b2a2d33055be163fad91ac9c3b096cb</code></td>
+</tr>
+<tr class="even">
+<td><code>Prohibited-Entry-0.95.bps</code></td>
+<td style="text-align: right;">21,881,789</td>
+<td><code>47430fee9c912dde3c29e0c1e4f6fbfc2fd7a779b2bac3e081d33dd5e56652e5</code></td>
+</tr>
+<tr class="odd">
+<td><code>Prohibited-Entry-0.95.z64</code></td>
+<td style="text-align: right;">67,108,864</td>
+<td><code>161ea708e3f6ea9b47297dd31d430006de7293315a6248f1427a17a8bd6180f9</code></td>
+</tr>
+</tbody>
+</table>
+</div><p><strong>Check the output</strong> by running the command for your
+system in the folder containing the game. Compare all 64 hexadecimal
+characters. Letter case doesn't matter.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable guide table"><table class="guide-table">
+<thead>
+<tr class="header">
+<th scope="col">System</th>
+<th scope="col">Command</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Windows PowerShell</td>
+<td><code>Get-FileHash -Algorithm SHA256 .\Prohibited-Entry-0.95.z64</code></td>
+</tr>
+<tr class="even">
+<td>Linux</td>
+<td><code>sha256sum Prohibited-Entry-0.95.z64</code></td>
+</tr>
+<tr class="odd">
+<td>macOS</td>
+<td><code>shasum -a 256 Prohibited-Entry-0.95.z64</code></td>
+</tr>
+</tbody>
+</table>
+</div></section>
+</div></section>
+  </main>
+ </div>
+ <footer class="footer"><strong>PROHIBITED ENTRY // N64</strong><br>Fan project • Established 2026 • <a href="#home">Back to top</a></footer>
+ <div class="bottomline"></div>
+</div>
+</body>
+</html>
