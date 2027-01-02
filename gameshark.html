@@ -1,0 +1,671 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="GameShark codes for Prohibited Entry N64 public alpha 0.77: 41 cheats and emulator profiles.">
+<meta name="theme-color" content="#0b0b0b">
+<title>PROHIBITED ENTRY :: GameShark Codes</title>
+<link rel="icon" href="logo.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+<style>
+.cheat{border:1px solid #424248;border-left:3px solid #8b1b1b;background:#181818;padding:10px;margin:0 0 10px}
+.cheat h3{color:#eee;font-size:13px;text-transform:uppercase;margin:0 0 5px}
+.cheat p{font-size:12px;margin-bottom:7px}
+.cheat details{border-top:1px solid #414141;padding:6px 0 0}
+.cheat summary{color:#f2a2a2;cursor:pointer;font-weight:bold;font-size:12px;padding:3px 0}
+.cheat pre{font:14px/1.55 'Courier New',monospace;background:#070707;color:#f0f0f0;white-space:pre;overflow-x:auto;border:1px solid #4e4e52;padding:10px;margin:7px 0;user-select:all}
+.copy-code{min-height:36px;border:2px outset #777;background:linear-gradient(#555,#222);color:white;padding:6px 11px;font:bold 11px Verdana,sans-serif;cursor:pointer}
+.copy-code:focus-visible,summary:focus-visible{outline:2px solid white;outline-offset:2px}
+.copy-status{margin-left:8px}
+.cheat-jump{line-height:2.2}
+</style>
+<script src="gameshark.js" defer></script>
+</head>
+<body>
+<div class="shell">
+ <div class="topline"></div>
+ <div class="masthead"><span>PROHIBITED ENTRY // N64</span><span>PUBLIC ALPHA // 0.77</span></div>
+ <header id="home"><img src="logo.png" alt="Prohibited Entry" width="1200" height="471"><p class="subtitle">The Nintendo 64 wrestling mod</p></header>
+ <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#trailer">Trailer</a><a href="features.html">Features</a><a href="downloads.html">Downloads</a><a href="gameshark.html" aria-current="page">GameShark</a><a href="about.html">About</a></nav>
+ <div class="layout">
+ <aside class="side" aria-label="Site information">
+ <section class="box"><h2 class="bar">Main menu</h2><ul><li><a href="index.html">Home</a></li><li><a href="index.html#trailer">Watch trailer</a></li><li><a href="features.html">Match types</a></li><li><a href="downloads.html">Latest release</a></li><li><a href="gameshark.html" aria-current="page">GameShark codes</a></li><li><a href="about.html">Project info</a></li></ul></section>
+ <section class="box"><h2 class="bar">Code pack info</h2><div class="content"><p class="small">VERSION</p><p class="light"><strong>Public Alpha 0.77</strong></p><p class="small">ROM ID</p><p class="small" style="overflow-wrap:anywhere">BDE5A263-3D5AE28F-C:45</p><span class="badge">41 CHEATS</span></div></section>
+ </aside>
+ <main class="main">
+ <section class="box"><h2 class="bar">GameShark // Public Alpha</h2><div class="content">
+ <div class="dateline">01.02.2027 // CHEAT PACK 0.77</div><h1>GameShark <span>codes</span></h1>
+ <p>41 optional codes converted specifically for the public 0.77 release of Prohibited Entry. No new ROM patch or master code required. The original No Mercy codes are not directly compatible.</p>
+ <a class="patch-button" href="Prohibited-Entry-0.77-GameShark.zip" download>Download 0.77 GameShark pack (15 KB)</a>
+ <p class="small">Includes Project64, Rosalie's Mupen GUI and RetroArch cheat files, an offline picker and instructions.</p>
+ <p><strong>Back up your in-game save first.</strong> Remove old No Mercy codes for this game. All cheats start off; select only the ones you need. Cash and wrestler edits can permanently change a saved game.</p>
+ </div></section>
+ <section class="box"><h2 class="bar">How to use</h2><div class="content">
+ <p><strong>Project64 3.0.1:</strong> Close the emulator, copy the supplied Project64 .cht into Config/Cheats, load the game and open Cheats (Ctrl+C).</p>
+ <p><strong>RMG:</strong> Close the emulator, copy the supplied RMG .cht into Cheats-User within its user configuration directory. Keep the filename unchanged; back up any existing profile first.</p>
+ <p><strong>RetroArch / Mupen64Plus-Next:</strong> Load the game, open Quick Menu &gt; Cheats, load the supplied .cht, enable the desired entries and Apply Changes. Leave the core-handled setting as supplied.</p>
+ <p><strong>Manual codes:</strong> Copy each complete block as one cheat, including every condition line. If your emulator rejects chained conditions, don't remove them.</p>
+ <p class="small">Gameplay checks were performed in Mupen64Plus-Next. Project64 recognised the pack, but gameplay under Wine was not verified; full RMG/RetroArch UI, physical GameShark and console testing are outstanding.</p>
+ </div></section>
+ <section class="box" id="codes"><h2 class="bar">Code index</h2><div class="content"><p class="cheat-jump"><a href="#p1">Player 1</a> | <a href="#p2">Player 2</a> | <a href="#p3">Player 3</a> | <a href="#p4">Player 4</a> | <a href="#caw">Create a wrestler</a> | <a href="#cash">Money</a> | <a href="#unlock">Unlocks</a></p>
+ <p>Player 1–4 refer to the original four match slots; tag rotations can change which wrestler occupies a slot. Choose only one Spirit/Special setting per slot. Never combine Full health with Stay down after knockdown. Avoid using Stay down in elimination matches.</p>
+ <p>Enable codes before entering a mode and disable them before the next cold boot. Avoid changing them mid-match or loading old save states.</p>
+ </div></section>
+ <section class="box cheat-group" id="p1"><h2 class="bar">Player 1</h2><div class="content"><article class="cheat"><h3>Max Spirit</h3><p>Full meter. Flick the stick to activate Special.</p><details><summary>Show code (19 lines)</summary><pre id="code-1">D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+81159A3E 0064
+D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+D2159A7E 0004
+81159A40 0258
+D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+D0159A7E 0000
+80159A7E 0002
+D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+D0159A7E 0001
+80159A7E 0002</pre><button type="button" class="copy-code" data-code="code-1">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Normal Spirit</h3><p>Hold the meter at 50 and clear Special.</p><details><summary>Show code (23 lines)</summary><pre id="code-2">D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+81159A3E 0032
+D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+81159A40 0078
+D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+D0159A7E 0001
+80159A7E 0000
+D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+D0159A7E 0002
+80159A7E 0000
+D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+D0159A7E 0004
+80159A7E 0000</pre><button type="button" class="copy-code" data-code="code-2">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>No Spirit</h3><p>Hold the meter at zero.</p><details><summary>Show code (23 lines)</summary><pre id="code-3">D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+81159A3E 0000
+D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+81159A40 012C
+D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+D0159A7E 0000
+80159A7E 0001
+D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+D0159A7E 0002
+80159A7E 0001
+D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+D0159A7E 0004
+80159A7E 0001</pre><button type="button" class="copy-code" data-code="code-3">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Always Special</h3><p>Keep Special active. Move position and range still apply.</p><details><summary>Show code (23 lines)</summary><pre id="code-4">D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+81159A3E 0064
+D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+81159A40 0258
+D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+D0159A7E 0000
+80159A7E 0004
+D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+D0159A7E 0001
+80159A7E 0004
+D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+D0159A7E 0002
+80159A7E 0004</pre><button type="button" class="copy-code" data-code="code-4">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Never Special</h3><p>Prevent a ready or active Special.</p><details><summary>Show code (40 lines)</summary><pre id="code-5">D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+D0159A7E 0002
+80159A7E 0000
+D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+D0159A7E 0004
+80159A7E 0000
+D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+D0159A7E 0012
+80159A7E 0010
+D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+D0159A7E 0014
+80159A7E 0010
+D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+D0159A7E 0022
+80159A7E 0020
+D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+D0159A7E 0024
+80159A7E 0020
+D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+D0159A7E 0032
+80159A7E 0030
+D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+D0159A7E 0034
+80159A7E 0030</pre><button type="button" class="copy-code" data-code="code-5">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Stay down after knockdown</h3><p>After a normal knockdown, keep this wrestler down at 1 HP. Cover them for a normal three-count. Avoid in elimination matches.</p><details><summary>Show code (15 lines)</summary><pre id="code-6">D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+D11599A6 0031
+81159A44 012C
+D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+D11599A6 0031
+81159A3A 0001
+D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+D11599A6 0045
+81159A3A 0001</pre><button type="button" class="copy-code" data-code="code-6">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Full health</h3><p>Refill HP. Knockdowns and submissions can still happen.</p><details><summary>Show code (4 lines)</summary><pre id="code-7">D10457A4 002A
+D11591FE 0002
+D3159A30 FFFF
+81159A3A 00FF</pre><button type="button" class="copy-code" data-code="code-7">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><p class="small"><a href="#codes">Back to code list</a></p></div></section><section class="box cheat-group" id="p2"><h2 class="bar">Player 2</h2><div class="content"><article class="cheat"><h3>Max Spirit</h3><p>Full meter. Flick the stick to activate Special.</p><details><summary>Show code (19 lines)</summary><pre id="code-8">D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+81159D96 0064
+D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+D2159DD6 0004
+81159D98 0258
+D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+D0159DD6 0000
+80159DD6 0002
+D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+D0159DD6 0001
+80159DD6 0002</pre><button type="button" class="copy-code" data-code="code-8">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Normal Spirit</h3><p>Hold the meter at 50 and clear Special.</p><details><summary>Show code (23 lines)</summary><pre id="code-9">D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+81159D96 0032
+D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+81159D98 0078
+D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+D0159DD6 0001
+80159DD6 0000
+D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+D0159DD6 0002
+80159DD6 0000
+D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+D0159DD6 0004
+80159DD6 0000</pre><button type="button" class="copy-code" data-code="code-9">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>No Spirit</h3><p>Hold the meter at zero.</p><details><summary>Show code (23 lines)</summary><pre id="code-10">D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+81159D96 0000
+D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+81159D98 012C
+D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+D0159DD6 0000
+80159DD6 0001
+D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+D0159DD6 0002
+80159DD6 0001
+D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+D0159DD6 0004
+80159DD6 0001</pre><button type="button" class="copy-code" data-code="code-10">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Always Special</h3><p>Keep Special active. Move position and range still apply.</p><details><summary>Show code (23 lines)</summary><pre id="code-11">D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+81159D96 0064
+D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+81159D98 0258
+D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+D0159DD6 0000
+80159DD6 0004
+D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+D0159DD6 0001
+80159DD6 0004
+D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+D0159DD6 0002
+80159DD6 0004</pre><button type="button" class="copy-code" data-code="code-11">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Never Special</h3><p>Prevent a ready or active Special.</p><details><summary>Show code (40 lines)</summary><pre id="code-12">D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+D0159DD6 0002
+80159DD6 0000
+D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+D0159DD6 0004
+80159DD6 0000
+D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+D0159DD6 0012
+80159DD6 0010
+D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+D0159DD6 0014
+80159DD6 0010
+D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+D0159DD6 0022
+80159DD6 0020
+D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+D0159DD6 0024
+80159DD6 0020
+D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+D0159DD6 0032
+80159DD6 0030
+D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+D0159DD6 0034
+80159DD6 0030</pre><button type="button" class="copy-code" data-code="code-12">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Stay down after knockdown</h3><p>After a normal knockdown, keep this wrestler down at 1 HP. Cover them for a normal three-count. Avoid in elimination matches.</p><details><summary>Show code (15 lines)</summary><pre id="code-13">D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+D1159CFE 0031
+81159D9C 012C
+D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+D1159CFE 0031
+81159D92 0001
+D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+D1159CFE 0045
+81159D92 0001</pre><button type="button" class="copy-code" data-code="code-13">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Full health</h3><p>Refill HP. Knockdowns and submissions can still happen.</p><details><summary>Show code (4 lines)</summary><pre id="code-14">D10457A4 002A
+D11591FE 0002
+D3159D88 FFFF
+81159D92 00FF</pre><button type="button" class="copy-code" data-code="code-14">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><p class="small"><a href="#codes">Back to code list</a></p></div></section><section class="box cheat-group" id="p3"><h2 class="bar">Player 3</h2><div class="content"><article class="cheat"><h3>Max Spirit</h3><p>Full meter. Flick the stick to activate Special.</p><details><summary>Show code (19 lines)</summary><pre id="code-15">D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+8115A0EE 0064
+D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+D215A12E 0004
+8115A0F0 0258
+D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+D015A12E 0000
+8015A12E 0002
+D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+D015A12E 0001
+8015A12E 0002</pre><button type="button" class="copy-code" data-code="code-15">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Normal Spirit</h3><p>Hold the meter at 50 and clear Special.</p><details><summary>Show code (23 lines)</summary><pre id="code-16">D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+8115A0EE 0032
+D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+8115A0F0 0078
+D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+D015A12E 0001
+8015A12E 0000
+D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+D015A12E 0002
+8015A12E 0000
+D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+D015A12E 0004
+8015A12E 0000</pre><button type="button" class="copy-code" data-code="code-16">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>No Spirit</h3><p>Hold the meter at zero.</p><details><summary>Show code (23 lines)</summary><pre id="code-17">D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+8115A0EE 0000
+D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+8115A0F0 012C
+D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+D015A12E 0000
+8015A12E 0001
+D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+D015A12E 0002
+8015A12E 0001
+D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+D015A12E 0004
+8015A12E 0001</pre><button type="button" class="copy-code" data-code="code-17">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Always Special</h3><p>Keep Special active. Move position and range still apply.</p><details><summary>Show code (23 lines)</summary><pre id="code-18">D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+8115A0EE 0064
+D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+8115A0F0 0258
+D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+D015A12E 0000
+8015A12E 0004
+D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+D015A12E 0001
+8015A12E 0004
+D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+D015A12E 0002
+8015A12E 0004</pre><button type="button" class="copy-code" data-code="code-18">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Never Special</h3><p>Prevent a ready or active Special.</p><details><summary>Show code (40 lines)</summary><pre id="code-19">D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+D015A12E 0002
+8015A12E 0000
+D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+D015A12E 0004
+8015A12E 0000
+D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+D015A12E 0012
+8015A12E 0010
+D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+D015A12E 0014
+8015A12E 0010
+D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+D015A12E 0022
+8015A12E 0020
+D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+D015A12E 0024
+8015A12E 0020
+D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+D015A12E 0032
+8015A12E 0030
+D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+D015A12E 0034
+8015A12E 0030</pre><button type="button" class="copy-code" data-code="code-19">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Stay down after knockdown</h3><p>After a normal knockdown, keep this wrestler down at 1 HP. Cover them for a normal three-count. Avoid in elimination matches.</p><details><summary>Show code (15 lines)</summary><pre id="code-20">D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+D115A056 0031
+8115A0F4 012C
+D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+D115A056 0031
+8115A0EA 0001
+D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+D115A056 0045
+8115A0EA 0001</pre><button type="button" class="copy-code" data-code="code-20">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Full health</h3><p>Refill HP. Knockdowns and submissions can still happen.</p><details><summary>Show code (4 lines)</summary><pre id="code-21">D10457A4 002A
+D11591FE 0002
+D315A0E0 FFFF
+8115A0EA 00FF</pre><button type="button" class="copy-code" data-code="code-21">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><p class="small"><a href="#codes">Back to code list</a></p></div></section><section class="box cheat-group" id="p4"><h2 class="bar">Player 4</h2><div class="content"><article class="cheat"><h3>Max Spirit</h3><p>Full meter. Flick the stick to activate Special.</p><details><summary>Show code (19 lines)</summary><pre id="code-22">D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+8115A446 0064
+D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+D215A486 0004
+8115A448 0258
+D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+D015A486 0000
+8015A486 0002
+D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+D015A486 0001
+8015A486 0002</pre><button type="button" class="copy-code" data-code="code-22">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Normal Spirit</h3><p>Hold the meter at 50 and clear Special.</p><details><summary>Show code (23 lines)</summary><pre id="code-23">D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+8115A446 0032
+D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+8115A448 0078
+D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+D015A486 0001
+8015A486 0000
+D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+D015A486 0002
+8015A486 0000
+D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+D015A486 0004
+8015A486 0000</pre><button type="button" class="copy-code" data-code="code-23">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>No Spirit</h3><p>Hold the meter at zero.</p><details><summary>Show code (23 lines)</summary><pre id="code-24">D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+8115A446 0000
+D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+8115A448 012C
+D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+D015A486 0000
+8015A486 0001
+D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+D015A486 0002
+8015A486 0001
+D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+D015A486 0004
+8015A486 0001</pre><button type="button" class="copy-code" data-code="code-24">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Always Special</h3><p>Keep Special active. Move position and range still apply.</p><details><summary>Show code (23 lines)</summary><pre id="code-25">D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+8115A446 0064
+D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+8115A448 0258
+D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+D015A486 0000
+8015A486 0004
+D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+D015A486 0001
+8015A486 0004
+D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+D015A486 0002
+8015A486 0004</pre><button type="button" class="copy-code" data-code="code-25">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Never Special</h3><p>Prevent a ready or active Special.</p><details><summary>Show code (40 lines)</summary><pre id="code-26">D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+D015A486 0002
+8015A486 0000
+D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+D015A486 0004
+8015A486 0000
+D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+D015A486 0012
+8015A486 0010
+D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+D015A486 0014
+8015A486 0010
+D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+D015A486 0022
+8015A486 0020
+D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+D015A486 0024
+8015A486 0020
+D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+D015A486 0032
+8015A486 0030
+D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+D015A486 0034
+8015A486 0030</pre><button type="button" class="copy-code" data-code="code-26">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Stay down after knockdown</h3><p>After a normal knockdown, keep this wrestler down at 1 HP. Cover them for a normal three-count. Avoid in elimination matches.</p><details><summary>Show code (15 lines)</summary><pre id="code-27">D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+D115A3AE 0031
+8115A44C 012C
+D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+D115A3AE 0031
+8115A442 0001
+D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+D115A3AE 0045
+8115A442 0001</pre><button type="button" class="copy-code" data-code="code-27">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Full health</h3><p>Refill HP. Knockdowns and submissions can still happen.</p><details><summary>Show code (4 lines)</summary><pre id="code-28">D10457A4 002A
+D11591FE 0002
+D315A438 FFFF
+8115A442 00FF</pre><button type="button" class="copy-code" data-code="code-28">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><p class="small"><a href="#codes">Back to code list</a></p></div></section><section class="box cheat-group" id="caw"><h2 class="bar">Create a wrestler</h2><div class="content"><article class="cheat"><h3>Offence - Head</h3><p>Set to 5 on the Create Superstar Parameter tab. Saving persists the change. Exceeding the points budget can lock editing.</p><details><summary>Show code (5 lines)</summary><pre id="code-29">D10457A4 0004
+D114E102 0002
+D114E11A E1C0
+D114E11E E1C0
+8014E53C 0005</pre><button type="button" class="copy-code" data-code="code-29">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Offence - Body</h3><p>Set to 5 on the Create Superstar Parameter tab. Saving persists the change. Exceeding the points budget can lock editing.</p><details><summary>Show code (5 lines)</summary><pre id="code-30">D10457A4 0004
+D114E102 0002
+D114E11A E1C0
+D114E11E E1C0
+8014E53D 0005</pre><button type="button" class="copy-code" data-code="code-30">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Offence - Arms</h3><p>Set to 5 on the Create Superstar Parameter tab. Saving persists the change. Exceeding the points budget can lock editing.</p><details><summary>Show code (5 lines)</summary><pre id="code-31">D10457A4 0004
+D114E102 0002
+D114E11A E1C0
+D114E11E E1C0
+8014E53E 0005</pre><button type="button" class="copy-code" data-code="code-31">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Offence - Legs</h3><p>Set to 5 on the Create Superstar Parameter tab. Saving persists the change. Exceeding the points budget can lock editing.</p><details><summary>Show code (5 lines)</summary><pre id="code-32">D10457A4 0004
+D114E102 0002
+D114E11A E1C0
+D114E11E E1C0
+8014E53F 0005</pre><button type="button" class="copy-code" data-code="code-32">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Offence - Flying</h3><p>Set to 5 on the Create Superstar Parameter tab. Saving persists the change. Exceeding the points budget can lock editing.</p><details><summary>Show code (5 lines)</summary><pre id="code-33">D10457A4 0004
+D114E102 0002
+D114E11A E1C0
+D114E11E E1C0
+8014E540 0005</pre><button type="button" class="copy-code" data-code="code-33">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Defence - Head</h3><p>Set to 5 on the Create Superstar Parameter tab. Saving persists the change. Exceeding the points budget can lock editing.</p><details><summary>Show code (5 lines)</summary><pre id="code-34">D10457A4 0004
+D114E102 0002
+D114E11A E1C0
+D114E11E E1C0
+8014E541 0005</pre><button type="button" class="copy-code" data-code="code-34">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Defence - Body</h3><p>Set to 5 on the Create Superstar Parameter tab. Saving persists the change. Exceeding the points budget can lock editing.</p><details><summary>Show code (5 lines)</summary><pre id="code-35">D10457A4 0004
+D114E102 0002
+D114E11A E1C0
+D114E11E E1C0
+8014E542 0005</pre><button type="button" class="copy-code" data-code="code-35">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Defence - Arms</h3><p>Set to 5 on the Create Superstar Parameter tab. Saving persists the change. Exceeding the points budget can lock editing.</p><details><summary>Show code (5 lines)</summary><pre id="code-36">D10457A4 0004
+D114E102 0002
+D114E11A E1C0
+D114E11E E1C0
+8014E543 0005</pre><button type="button" class="copy-code" data-code="code-36">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Defence - Legs</h3><p>Set to 5 on the Create Superstar Parameter tab. Saving persists the change. Exceeding the points budget can lock editing.</p><details><summary>Show code (5 lines)</summary><pre id="code-37">D10457A4 0004
+D114E102 0002
+D114E11A E1C0
+D114E11E E1C0
+8014E544 0005</pre><button type="button" class="copy-code" data-code="code-37">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>Defence - Flying</h3><p>Set to 5 on the Create Superstar Parameter tab. Saving persists the change. Exceeding the points budget can lock editing.</p><details><summary>Show code (5 lines)</summary><pre id="code-38">D10457A4 0004
+D114E102 0002
+D114E11A E1C0
+D114E11E E1C0
+8014E545 0005</pre><button type="button" class="copy-code" data-code="code-38">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><p class="small"><a href="#codes">Back to code list</a></p></div></section><section class="box cheat-group" id="cash"><h2 class="bar">Money</h2><div class="content"><article class="cheat"><h3>Championship</h3><p>Top up to $65,535 on the Championship match card. Higher balances stay intact. Can change your save.</p><details><summary>Show code (4 lines)</summary><pre id="code-39">D00A9578 0008
+D10457A4 0015
+D1097ED8 0000
+81097EDA FFFF</pre><button type="button" class="copy-code" data-code="code-39">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><article class="cheat"><h3>SmackDown Mall</h3><p>Top up to $65,535 in the shop. Reopen it to refresh the display. Can change your save.</p><details><summary>Show code (4 lines)</summary><pre id="code-40">D10457A4 0004
+D114E102 0006
+D114E5D4 0000
+8114E5D6 FFFF</pre><button type="button" class="copy-code" data-code="code-40">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><p class="small"><a href="#codes">Back to code list</a></p></div></section><section class="box cheat-group" id="unlock"><h2 class="bar">Unlocks</h2><div class="content"><article class="cheat"><h3>Mall items and secrets</h3><p>Enable before opening the Mall or choosing wrestlers. Cold boot with cheats off to reset. Replaces both original unlock codes.</p><details><summary>Show code (4 lines)</summary><pre id="code-41">D10D9A62 00AF
+D10D9A64 1440
+D10D9A66 0003
+810D9A66 0010</pre><button type="button" class="copy-code" data-code="code-41">Copy code</button><span class="copy-status small" role="status" aria-live="polite"></span></details></article><p class="small"><a href="#codes">Back to code list</a></p></div></section>
+ <section class="box"><h2 class="bar">Credits &amp; compatibility</h2><div class="content"><p>Based on the <a href="https://www.world-of-nintendo.com/game_shark/nintendo_64/wwf_no_mercy.shtml">original No Mercy GameShark reference list</a>, adapted for Prohibited Entry 0.77. These are replacement effects, not universal compatibility with unmodified codes or other builds.</p><p class="small">See START-HERE.txt and Checks.txt in the pack for full instructions and testing limits.</p></div></section>
+ </main>
+ </div>
+ <footer class="footer"><strong>PROHIBITED ENTRY // N64</strong><br>Fan project • Established 2026 • <a href="#home">Back to top</a></footer><div class="bottomline"></div>
+</div>
+</body>
+</html>
