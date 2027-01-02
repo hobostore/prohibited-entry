@@ -1,0 +1,93 @@
+/* All themes share the original black shell and metallic 2000s component shapes. */
+:root {
+  --theme-bright:#f13939; --theme-link:#f2a2a2; --theme-mid:#8b1b1b; --theme-border:#ad3a3c;
+  --theme-dark:#360b0b; --theme-deep:#260607; --theme-bar1:#702224; --theme-bar2:#3a0b0b;
+  --theme-bar4:#590c0d; --theme-hover:#882626; --theme-stripe:#a52121; --theme-stripe-dark:#510808;
+  --theme-logo-filter:none; --theme-header:#260709; --theme-button1:#8f3434; --theme-button2:#420b0b;
+  --theme-button3:#280606; --theme-button4:#570c0d; --theme-button-border:#a65353;
+  --theme-note:#efb4b4;
+}
+html[data-theme="blue"] {
+  --theme-bright:#75b5ff; --theme-link:#a7d3ff; --theme-mid:#24558d; --theme-border:#427abb;
+  --theme-dark:#101d37; --theme-deep:#07101e; --theme-bar1:#24496f; --theme-bar2:#13243e;
+  --theme-bar4:#173957; --theme-hover:#355a89; --theme-stripe:#326baa; --theme-stripe-dark:#183154;
+  --theme-logo-filter:hue-rotate(215deg) saturate(.85); --theme-header:#101d33;
+  --theme-button1:#365e91; --theme-button2:#162d4c; --theme-button3:#0c1b30; --theme-button4:#244670;
+  --theme-button-border:#5c86af; --theme-note:#bddcff;
+}
+html[data-theme="pink"] {
+  --theme-bright:#ff82ce; --theme-link:#ffb5e0; --theme-mid:#9a3e77; --theme-border:#c05d9a;
+  --theme-dark:#351128; --theme-deep:#210819; --theme-bar1:#742c58; --theme-bar2:#42142f;
+  --theme-bar4:#601d47; --theme-hover:#884166; --theme-stripe:#a7447a; --theme-stripe-dark:#531c3b;
+  --theme-logo-filter:hue-rotate(320deg) saturate(.72); --theme-header:#2e1025;
+  --theme-button1:#974572; --theme-button2:#461b35; --theme-button3:#2e1022; --theme-button4:#682b4d;
+  --theme-button-border:#b66b9b; --theme-note:#ffd0e9;
+}
+html[data-theme="white"] {
+  --theme-bright:#ffffff; --theme-link:#e9e9e9; --theme-mid:#999999; --theme-border:#9f9f9f;
+  --theme-dark:#292929; --theme-deep:#141414; --theme-bar1:#585858; --theme-bar2:#363636;
+  --theme-bar4:#454545; --theme-hover:#595959; --theme-stripe:#c1c1c1; --theme-stripe-dark:#636363;
+  --theme-logo-filter:grayscale(1) brightness(1.18); --theme-header:#242424;
+  --theme-button1:#626262; --theme-button2:#353535; --theme-button3:#202020; --theme-button4:#454545;
+  --theme-button-border:#aaa; --theme-note:#e8e8e8;
+}
+html[data-theme="green"] {
+  --theme-bright:#8ee2a1; --theme-link:#b9f2c8; --theme-mid:#327849; --theme-border:#5d9e6d;
+  --theme-dark:#122c1b; --theme-deep:#081d10; --theme-bar1:#315e3c; --theme-bar2:#173522;
+  --theme-bar4:#254d30; --theme-hover:#436f4b; --theme-stripe:#4a9460; --theme-stripe-dark:#244e31;
+  --theme-logo-filter:hue-rotate(110deg) saturate(.75); --theme-header:#10271a;
+  --theme-button1:#477b52; --theme-button2:#23442b; --theme-button3:#112a19; --theme-button4:#335c3d;
+  --theme-button-border:#79a783; --theme-note:#d0f0d7;
+}
+/* The original red rules remain untouched; non-red choices recolour only decorative accents. */
+html[data-theme]:not([data-theme="red"]) a { color:var(--theme-link); }
+html[data-theme]:not([data-theme="red"]) a:hover { color:#fff; }
+html[data-theme]:not([data-theme="red"]) :is(.topline,.bottomline) {
+  background:repeating-linear-gradient(135deg,var(--theme-stripe) 0 12px,var(--theme-stripe-dark) 12px 14px,#252527 14px 26px,#151515 26px 28px);
+  border-bottom-color:var(--theme-border);
+}
+html[data-theme]:not([data-theme="red"]) header {
+  background:radial-gradient(ellipse at 50% 58%,var(--theme-header),transparent 68%),#020202;
+}
+html[data-theme]:not([data-theme="red"]) header img { filter:var(--theme-logo-filter); }
+html[data-theme]:not([data-theme="red"]) nav { border-bottom-color:var(--theme-mid); }
+html[data-theme]:not([data-theme="red"]) :is(nav a,.side li a,.footer a) { color:#f2f2f2; }
+html[data-theme]:not([data-theme="red"]) :is(nav a:hover,nav a[aria-current=page],.side a[aria-current=page]) {
+  background:linear-gradient(var(--theme-hover),var(--theme-dark));color:white;
+}
+html[data-theme]:not([data-theme="red"]) .side li a:hover { background:var(--theme-dark);color:white; }
+html[data-theme]:not([data-theme="red"]) .side li a:before { color:var(--theme-bright); }
+html[data-theme]:not([data-theme="red"]) .bar:not(.change-issue .bar) {
+  background:linear-gradient(var(--theme-bar1) 0,var(--theme-bar2) 48%,var(--theme-deep) 50%,var(--theme-bar4) 100%);
+  border-bottom-color:var(--theme-border);box-shadow:inset 0 1px 0 var(--theme-border);
+}
+html[data-theme]:not([data-theme="red"]) h1 span { color:var(--theme-bright); }
+html[data-theme]:not([data-theme="red"]) :is(.feature-list li,.patch-step,.cheat) { border-left-color:var(--theme-mid); }
+html[data-theme]:not([data-theme="red"]) .cheat summary { color:var(--theme-link); }
+html[data-theme]:not([data-theme="red"]) .change-group h3 { color:var(--theme-note); }
+html[data-theme]:not([data-theme="red"]) .change-badge {
+  border-color:var(--theme-mid);background:var(--theme-dark);color:var(--theme-note);
+}
+html[data-theme]:not([data-theme="red"]) .change-index a:hover { background:var(--theme-dark); }
+html[data-theme]:not([data-theme="red"]) .patch-button:not(:disabled) {
+  background:linear-gradient(var(--theme-button1),var(--theme-button2) 49%,var(--theme-button3) 50%,var(--theme-button4));
+  border-color:var(--theme-button-border);color:white;
+}
+html[data-theme]:not([data-theme="red"]) #patch-progress { accent-color:var(--theme-bright); }
+/* Theme picker is compact, keyboard-friendly and labelled by name (not colour alone). */
+.theme-toolbar {
+  display:flex;justify-content:flex-end;align-items:center;gap:8px;
+  padding:5px 12px;border-bottom:1px solid #424242;background:#101010;
+  color:#d2d2d2;font:bold 10px Verdana,Arial,sans-serif;letter-spacing:.06em;
+}
+.theme-toolbar label { text-transform:uppercase; }
+.theme-toolbar select {
+  cursor:pointer;min-width:119px;max-width:100%;min-height:29px;padding:3px 7px;
+  border:1px solid var(--theme-border);border-radius:0;background:#171717;color:#f5f5f5;
+  font:bold 11px Verdana,Arial,sans-serif;
+}
+.theme-toolbar select:focus-visible { outline:2px solid #fff;outline-offset:2px; }
+@media(max-width:600px) {
+  .theme-toolbar { justify-content:center;padding:6px 8px; }
+  .theme-toolbar select { min-height:36px; }
+}
