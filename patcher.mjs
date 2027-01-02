@@ -1,3 +1,4 @@
+import { showReleaseVersion } from './release-version.mjs';
 const $=id=>document.getElementById(id);
 const form=$('patch-form'),rom=$('rom-file'),patch=$('patch-file'),apply=$('apply-patch'),
   status=$('patch-status'),bar=$('patch-progress'),save=$('save-rom');
@@ -15,11 +16,12 @@ try{
   if(!response.ok)throw Error('Release information is unavailable. Please refresh.');
   release=await response.json();
   if(!release?.source?.sha256||!release?.patch?.sha256||!release?.target?.sha256) throw Error('Release information is incomplete.');
+  showReleaseVersion(release);
   if(release.patch.url){$('local-patch').hidden=true;patch.required=false;$('hosted-patch').hidden=false;}
   $('patch-details').textContent=release.patch.filename+' · '+release.version+' '+release.channel;
   message('Choose your clean backup and '+(release.patch.url?'apply the official patch.':'the matching extracted BPS patch.'));
   update();
-}catch(e){release=null;fail(e.message)}
+}catch(e){release=null;showReleaseVersion(null);fail(e.message)}
 form.addEventListener('submit',async event=>{
   event.preventDefault();if(busy||apply.disabled||!release)return;
   clearOutput();busy=true;update();

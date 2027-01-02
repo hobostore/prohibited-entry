@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Prohibited Entry — an independent fan-made WWF No Mercy mod for the Nintendo 64. Alpha release coming soon.">
+<meta name="description" content="Prohibited Entry — an independent fan-made WWF No Mercy mod for the Nintendo 64. Public alpha releases and updates.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; worker-src 'self'; connect-src 'self'; img-src 'self'; style-src 'self'; form-action 'none'; base-uri 'self'; object-src 'none'">
 <meta name="theme-color" content="#0b0b0b">
 <title>PROHIBITED ENTRY :: Downloads</title>
@@ -14,25 +14,26 @@
 <body>
 <div class="shell">
  <div class="topline"></div>
- <div class="masthead"><span>PROHIBITED ENTRY // N64</span><span>STATUS: IN DEVELOPMENT</span></div>
+ <div class="masthead"><span>PROHIBITED ENTRY // N64</span><span data-release-label>CHECKING VERSION…</span></div>
  <header id="home"><img src="logo.png" alt="Prohibited Entry" width="1200" height="471"><p class="subtitle">The Nintendo 64 wrestling mod</p></header>
  <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#trailer">Trailer</a><a href="features.html">Features</a><a href="downloads.html" aria-current="page">Downloads</a><a href="about.html">About</a></nav>
  <div class="layout">
   <aside class="side" aria-label="Site information">
    <section class="box"><h2 class="bar">Main menu</h2><ul><li><a href="index.html">Home</a></li><li><a href="index.html#trailer">Watch trailer</a></li><li><a href="features.html">Match types</a></li><li><a href="downloads.html" aria-current="page">Latest release</a></li><li><a href="about.html">Project info</a></li></ul></section>
-   <section class="box"><h2 class="bar">Game info</h2><div class="content"><p class="small">PLATFORM</p><p class="light"><strong>Nintendo 64</strong></p><p class="small">BASE GAME</p><p class="light"><strong>WWF No Mercy</strong></p><span class="badge">ALPHA // TBA</span></div></section>
-   <section class="box"><h2 class="bar">Site status</h2><div class="content small">The project is in active development. Check back for news on the first public alpha.</div></section>
+   <section class="box"><h2 class="bar">Game info</h2><div class="content"><p class="small">PLATFORM</p><p class="light"><strong>Nintendo 64</strong></p><p class="small">BASE GAME</p><p class="light"><strong>WWF No Mercy</strong></p><span class="badge" data-release-label>CHECKING VERSION…</span></div></section>
+   <section class="box"><h2 class="bar">Site status</h2><div class="content small">The public alpha is in active development. Check the current release version before updating.</div></section>
   </aside>
   <main class="main">
    <section class="box" id="download">
     <h2 class="bar">ROM patcher // N64</h2>
     <div class="content">
      <h1>Patch your <span>ROM</span></h1>
+      <p class="badge" role="status" aria-live="polite">CURRENT VERSION // <strong data-release-label>CHECKING RELEASE…</strong></p>
      <p class="patcher-intro">Apply Prohibited Entry to your own clean N64 game backup. Everything happens on your device. Your ROM is never uploaded.</p>
      <form id="patch-form">
       <div class="patch-step"><label for="rom-file"><strong>01 // Choose clean ROM</strong></label><p class="small">WWF No Mercy (USA) (Rev 1) · big-endian .z64 · 32 MiB</p><input id="rom-file" type="file" accept=".z64,application/octet-stream" required></div>
-      <div class="patch-step" id="local-patch"><label for="patch-file"><strong>02 // Choose patch</strong></label><p class="small" id="patch-details">Prohibited Entry 0.77 Alpha · extracted .bps file</p><input id="patch-file" type="file" accept=".bps,application/octet-stream" required></div>
-      <div class="patch-step" id="hosted-patch" hidden><strong>02 // Official patch</strong><p class="small">Selected release patch downloads automatically.</p></div>
+      <div class="patch-step" id="local-patch"><label for="patch-file"><strong>02 // Choose patch</strong></label><p class="small" id="patch-details">Matching release · extracted .bps file</p><input id="patch-file" type="file" accept=".bps,application/octet-stream" required></div>
+      <div class="patch-step" id="hosted-patch" hidden><strong>02 // Official patch</strong><p class="small">The official patch for the current version downloads automatically.</p></div>
       <button class="patch-button" id="apply-patch" type="submit" disabled>03 // APPLY PATCH</button>
       <progress id="patch-progress" value="0" max="100" aria-label="Patching progress"></progress>
       <p id="patch-status" role="status" aria-live="polite">Loading release information…</p>
