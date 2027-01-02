@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Prohibited Entry — an independent fan-made WWF No Mercy mod for the Nintendo 64. Release changelog, fixes, additions and known issues.">
+<meta name="theme-color" content="#0b0b0b">
+<title>PROHIBITED ENTRY :: Changelog</title>
+<link rel="icon" href="logo.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="release-version.mjs"></script>
+<style>
+.change-index{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.change-index a{font:bold 11px Verdana,sans-serif;padding:6px 9px;background:#1d1d1d;border:1px solid #5b5b5b;text-decoration:none}
+.change-index a:hover{background:#380c0d}
+.change-lead{color:#eee;font-weight:bold}
+.change-group{border-top:1px solid #333;margin-top:14px;padding-top:12px}
+.change-group h3{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:#efb4b4;margin:0 0 7px}
+.change-group ul,.release-list{margin:6px 0 0;padding-left:19px}
+.change-group li,.release-list li{margin-bottom:7px}
+.change-group li:last-child,.release-list li:last-child{margin-bottom:0}
+.change-group strong,.release-list strong{color:#f0f0f0}
+.change-table{border-collapse:collapse;width:100%;margin:9px 0 4px;font-size:12px;table-layout:fixed}
+.change-table th,.change-table td{border:1px solid #444;padding:8px;text-align:left;vertical-align:top;overflow-wrap:break-word}
+.change-table th{background:#29292a;color:#fff;font-size:10px;text-transform:uppercase;letter-spacing:.06em}
+.change-table td{background:#151515}
+.change-table th:first-child{width:30%}
+.change-box{scroll-margin-top:12px}
+.change-badge{display:inline-block;border:1px solid #6d5454;background:#290b0b;padding:3px 7px;font:bold 10px 'Courier New',monospace;color:#efd3d3;letter-spacing:.05em;margin-bottom:9px}
+.change-issue .bar{background:linear-gradient(#555,#303030 49%,#1b1b1b 50%,#373737);border-bottom-color:#777;box-shadow:inset 0 1px 0 #888}
+@media(max-width:600px){.change-table{font-size:11px}.change-table th,.change-table td{padding:6px}.change-table th:first-child{width:28%}.change-index a{padding:8px 10px}.change-group li,.release-list li{margin-bottom:9px}}
+</style>
+</head>
+<body>
+<div class="shell">
+ <div class="topline"></div>
+ <div class="masthead"><span>PROHIBITED ENTRY // N64</span><span data-release-label>CHECKING VERSION…</span></div>
+ <header id="home"><img src="logo.png" alt="Prohibited Entry" width="1200" height="471"><p class="subtitle">The Nintendo 64 wrestling mod</p></header>
+ <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#trailer">Trailer</a><a href="features.html">Features</a><a href="downloads.html">Downloads</a><a href="gameshark.html">GameShark</a><a href="changelog.html" aria-current="page">Changelog</a><a href="about.html">About</a></nav>
+ <div class="layout">
+  <aside class="side" aria-label="Site information">
+   <section class="box"><h2 class="bar">Main menu</h2><ul><li><a href="index.html">Home</a></li><li><a href="index.html#trailer">Watch trailer</a></li><li><a href="features.html">Match types</a></li><li><a href="downloads.html">Latest release</a></li><li><a href="gameshark.html">GameShark codes</a></li><li><a href="changelog.html" aria-current="page">Changelog</a></li><li><a href="about.html">Project info</a></li></ul></section>
+   <section class="box"><h2 class="bar">Game info</h2><div class="content"><p class="small">PLATFORM</p><p class="light"><strong>Nintendo 64</strong></p><p class="small">BASE GAME</p><p class="light"><strong>WWF No Mercy</strong></p><span class="badge" data-release-label>CHECKING VERSION…</span></div></section>
+   <section class="box"><h2 class="bar">Release archive</h2><ul><li><a href="#v095">0.95 Alpha</a></li><li><a href="#v091">0.91 Hotfix</a></li><li><a href="#v090">0.90 Major update</a></li><li><a href="#known-issues">Known issues</a></li></ul></section>
+   <section class="box"><h2 class="bar">Site status</h2><div class="content small">The public alpha is in active development. Check the current release version before updating.</div></section>
+   <section class="box" id="socials"><h2 class="bar">Socials</h2><div class="content"><p class="small">X / TWITTER</p><p><a href="https://x.com/TheftMachineMod">@TheftMachineMod</a></p><p class="small">Follow for project news and release updates.</p></div></section>
+  </aside>
+  <main class="main" data-release-home>
+   <section class="box"><h2 class="bar">Release history // N64</h2><div class="content">
+     <div class="dateline">PUBLIC ALPHA // CURRENT VERSION: <span data-release-label aria-live="polite">CHECKING VERSION…</span></div>
+     <h1>Change<span>log</span></h1>
+     <p class="change-lead">New features, community-reported fixes and what still needs work.</p>
+     <p>Thanks to everyone testing the alpha and reporting bugs. Here are the public changes since the original 0.77 release.</p>
+     <div class="change-index" aria-label="Jump to release"><a href="#v095">0.95</a><a href="#v091">0.91</a><a href="#v090">0.90</a><a href="#known-issues">Known issues</a></div>
+     <a class="patch-button" href="downloads.html">Patch to the latest N64 release</a>
+   </div></section>
+
+   <section class="box change-box" id="v095"><h2 class="bar">Version 0.95 // Alpha</h2><div class="content">
+     <div class="dateline">01.02.2027 // NEW MATCH &amp; ROSTER FIXES</div>
+     <span class="change-badge">PUBLIC RELEASE</span><h1>King of the <span>Road</span></h1>
+     <p>WCW's infamous moving-truck match joins Exhibition. Fight through the trailer, climb the fencing and sound the horn to win.</p>
+     <ul class="release-list">
+       <li><strong>King of the Road:</strong> a moving countryside backdrop, climbable trailer partitions, HUD, multi-angle move replays and a button-mashing horn finish.</li>
+       <li><strong>Complete roster selection:</strong> additional wrestlers are now accessible across match selection screens, including King of the Ring with all 24 added championships.</li>
+       <li><strong>Random select:</strong> the pool now includes all 405 roster entries, not just the original No Mercy roster.</li>
+       <li>Fixed guest championship holders and saved tournament lineups.</li>
+     </ul>
+   </div></section>
+
+   <section class="box change-box" id="v091"><h2 class="bar">Version 0.91 // Hotfix</h2><div class="content">
+     <div class="dateline">01.02.2027 // CHAMPIONSHIP SELECTOR</div>
+     <h1>Title selection <span>fix</span></h1>
+     <ul class="release-list">
+       <li>All 24 added championships now appear wherever the BELT tab is available, including Exhibition, King of the Ring, Pay Per View, Royal Rumble, Guest Referee, Ladder and Iron Man.</li>
+       <li>Press Z or D-pad left/right to switch promotions.</li>
+       <li>Fixed championship awards, tournament save restoration and Royal Rumble winner detection.</li>
+     </ul>
+   </div></section>
+
+   <section class="box change-box" id="v090"><h2 class="bar">Version 0.90 // Major update</h2><div class="content">
+     <div class="dateline">01.02.2027 // SINCE THE 0.77 ALPHA</div>
+     <h1>New belts. New <span>possibilities.</span></h1>
+     <p>Everything unlocked from the start, Luna and Sable, 24 new championships, 40 built-in cheats, expanded roster editing (work in progress), usable tables, optional referees, and custom matches in more modes.</p>
+     <div class="change-group"><h3>Fixes from your reports // Crashes &amp; matches</h3><ul>
+       <li>Fixed the <strong>black-screen freeze</strong> on the VS screen before matches, including Kyle O'Reilly vs Darby Allin in WCW arenas.</li>
+       <li><strong>RVD's Five-Star Frog Splash</strong> no longer launches backwards.</li>
+       <li>Top-rope moves connect properly in Double Ring.</li>
+       <li>You can leave and re-enter both rings in Double Ring (hold a direction and press C-Up).</li>
+       <li>Moves on the strip between the rings no longer desync.</li>
+       <li>Ambulance CPU can drag opponents up the aisle and into the ambulance.</li>
+       <li>Fixed the steel cage fading on the wrong side.</li>
+     </ul></div>
+     <div class="change-group"><h3>Entrances &amp; taunts</h3><ul>
+       <li>Goldberg walks down the middle and performs his own flex and roar.</li>
+       <li>Only DDP performs the diamond sign.</li>
+       <li>X-Pac and Road Dogg have their own entrance poses back.</li>
+       <li>Fixed Jeff Jarrett's hands during taunts.</li>
+     </ul></div>
+     <div class="change-group"><h3>Visual fixes</h3>
+       <table class="change-table"><thead><tr><th scope="col">Fix</th><th scope="col">Wrestlers</th></tr></thead><tbody>
+       <tr><td>Face marks</td><td>Chris Jericho, Billy Gunn, Kenny Omega, Joey Styles</td></tr>
+       <tr><td>Chest &amp; shirt layers</td><td>Brody King, Brodie Lee, John Silver, Matt Hardy</td></tr>
+       <tr><td>Mixed-up gear</td><td>Kip Sabian, Brian Cage, Big Show</td></tr>
+       <tr><td>Hair colour</td><td>JD Drake</td></tr>
+       </tbody></table>
+     </div>
+     <div class="change-group"><h3>Performance</h3><ul><li>Reduced slowdown when switching to AEW, and in Double Ring and Trios.</li></ul></div>
+   </div></section>
+
+   <section class="box change-box"><h2 class="bar">0.90 // New additions</h2><div class="content">
+     <div class="change-group" style="border-top:0;margin-top:0;padding-top:0"><h3>Everything unlocked from the start</h3><p>All 161 SmackDown Mall items, hidden wrestlers (including HBK, Cactus Jack and André) and belts. Existing cash and saves are left alone by the unlocks.</p><p><strong>Luna and Sable</strong> are available under WWF Bonus.</p></div>
+     <div class="change-group"><h3>24 new championships</h3><p>31 belts in total, with independent champions and title defences. The AEW belts have new artwork.</p>
+       <table class="change-table"><thead><tr><th scope="col">Promotion</th><th scope="col">Singles</th><th scope="col">Tag</th></tr></thead><tbody>
+       <tr><td><strong>AEW</strong></td><td>World, TNT, International, Women's World, TBS</td><td>World Tag Team</td></tr>
+       <tr><td><strong>WCW</strong></td><td>World Heavyweight, United States, Television, Cruiserweight</td><td>World Tag Team</td></tr>
+       <tr><td><strong>ECW</strong></td><td>World Heavyweight, Television, Classic Heavyweight, FTW, FMW, NWA</td><td>World Tag Team</td></tr>
+       <tr><td><strong>TNA</strong></td><td>World Heavyweight, X Division, Women's, Classic World, Classic X Division</td><td>World Tag Team</td></tr>
+       </tbody></table>
+       <p>All 330 additional wrestlers are available in WWF title matches, with broader selection fixes in 0.95.</p>
+     </div>
+     <div class="change-group"><h3>Custom matches in more modes</h3><p>Hell in a Cell, Death Match, Bullrope, Inferno, Ambulance, Double Ring and Trios now work in Pay Per View, King of the Ring and Universe.</p></div>
+     <div class="change-group"><h3>Edit and clone additional wrestlers // WIP</h3><ul>
+       <li>Mix tops, arms, legs and boots from 109 AEW wrestlers.</li>
+       <li>Change whole movesets or individual moves.</li>
+       <li>Clone wrestlers into your CAW slots.</li>
+     </ul></div>
+     <div class="change-group"><h3>Tables</h3><ul>
+       <li>Retrieve a table from the crowd.</li><li>Lean it in the corner and Irish whip someone through it.</li><li>Stand on a table with an opponent and brawl.</li><li>Lay an opponent on it and dive through them from the top rope.</li>
+     </ul></div>
+     <div class="change-group"><h3>40 built-in cheats</h3><p>Open <strong>Commissioner &gt; Cheats</strong>. No GameShark needed.</p>
+       <table class="change-table"><thead><tr><th scope="col">Tab</th><th scope="col">Options</th></tr></thead><tbody><tr><td>Players 1–4</td><td>Max / Normal / No Spirit, Always / Never Special, Stay Down, Full Health</td></tr><tr><td>General</td><td>Championship Cash, Mall Cash, offence and defence boosts</td></tr></tbody></table>
+     </div>
+     <div class="change-group"><h3>Other improvements</h3><ul>
+       <li>Referee on/off under Interference.</li><li>Full roster in Survival.</li><li>Improved Tag and Trios AI.</li><li>Fixed King of the Ring draws and several menus.</li>
+     </ul></div>
+   </div></section>
+
+   <section class="box change-box change-issue" id="known-issues"><h2 class="bar">Still on the list // Known issues</h2><div class="content">
+     <h1>Still a <span>work in progress</span></h1>
+     <ul class="release-list">
+       <li>Double Ring 4v4 can still slow down, particularly with both referees enabled.</li>
+       <li>Slowdown with managers at ringside on N64 hardware is under investigation.</li>
+       <li>Steam Deck slowdown, default Project64 compatibility and SummerCart freezes need further testing.</li>
+       <li>Some Universe portrait mix-ups and isolated hand or knee visual glitches are hard to reproduce.</li>
+     </ul>
+     <p class="small" style="margin-top:12px">Please include the version, emulator or console, match type, wrestlers and arena if reporting an issue. The public alpha is still being tested on different setups.</p>
+     <p><a href="https://x.com/TheftMachineMod">Follow @TheftMachineMod for updates.</a></p>
+   </div></section>
+  </main>
+ </div>
+ <footer class="footer"><strong>PROHIBITED ENTRY // N64</strong><br>Fan project • Established 2026 • <a href="#home">Back to top</a></footer>
+ <div class="bottomline"></div>
+</div>
+</body>
+</html>
