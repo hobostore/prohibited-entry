@@ -1,6 +1,6 @@
 {
   "name": "Prohibited Entry",
-  "version": "0.77",
+  "version": "0.90",
   "channel": "alpha",
   "platform": "Nintendo 64",
   "source": {
@@ -14,17 +14,17 @@
   },
   "patch": {
     "format": "BPS",
-    "filename": "Prohibited-Entry-0.77.bps",
-    "url": "./Prohibited-Entry-0.77.bps",
-    "sizeBytes": 21767498,
-    "sha256": "e9babf21433743bc6fedcb47dc583c6886838a6f1f572631fd4edf29e83ab42b"
+    "filename": "Prohibited-Entry-0.90.bps",
+    "url": "./Prohibited-Entry-0.90.bps",
+    "sizeBytes": 21836593,
+    "sha256": "40381d90b1ed7fa9936c2afa547d288ae4353b97c6700a01a336def115370e84"
   },
   "target": {
     "format": "z64",
     "byteOrder": "big-endian",
     "sizeBytes": 67108864,
-    "sha256": "da10db28490111674b7128847c7d17741a3e7e7b437d0d5777bd357131dcf791",
-    "crc32": "f28009f6"
+    "sha256": "5f05286e7240407eb5f80ca107d2281a84181b6b2b75775bc3f16690e7f25c4a",
+    "crc32": "9ab132f9"
   },
-  "outputFilename": "Prohibited-Entry-0.77.z64"
+  "outputFilename": "Prohibited-Entry-0.90.z64"
 }
