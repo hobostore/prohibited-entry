@@ -1,0 +1,36 @@
+/* A lighter-weight classic fan-site layout: one clear menu and one content column. */
+header { padding:14px 16px 13px; }
+header img { width:min(100%,540px); }
+nav { display:grid;grid-template-columns:repeat(6,minmax(0,1fr)); }
+nav a { text-align:center;padding:12px 8px;min-width:0; }
+.layout { display:block;padding:16px; }
+.main { width:100%;min-width:0; }
+.main .box { margin-bottom:14px; }
+.main .box:last-child { margin-bottom:0; }
+.main .content { padding:16px 19px; }
+.main .content > p { max-width:77ch; }
+.theme-toolbar { justify-content:space-between;flex-wrap:wrap;gap:7px 14px;padding:5px 12px; }
+.socials-compact { display:flex;align-items:center;gap:6px;min-width:0;flex-wrap:wrap;font-size:10px;letter-spacing:0; }
+.socials-compact span { color:#aaa;text-transform:uppercase;letter-spacing:.04em; }
+.socials-compact a { overflow-wrap:anywhere; }
+.theme-picker { display:flex;align-items:center;gap:7px; }
+.quick-links { display:flex;flex-wrap:wrap;gap:8px 20px;font-size:12px;font-weight:bold; }
+.main .trailer-player { max-width:690px;margin:0 auto; }
+.main .trailer-meta,.main .trailer-caption { max-width:690px;margin-left:auto;margin-right:auto; }
+@media(max-width:600px){
+  header { padding:10px 12px 9px; }
+  header img { width:min(100%,480px); }
+  nav { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  nav a { display:flex;align-items:center;justify-content:center;min-height:42px;padding:8px 5px; }
+  .theme-toolbar { padding:5px 8px;justify-content:space-between;column-gap:8px; }
+  .theme-picker { gap:4px; }
+  .theme-toolbar select { min-width:106px;min-height:36px;font-size:11px; }
+  .socials-compact { gap:4px;font-size:10px; }
+  .layout { padding:9px; }
+  .main .box { margin-bottom:10px; }
+  .main .content { padding:12px; }
+  .quick-links { font-size:11px;gap:8px 16px; }
+}
+@media(max-width:330px){
+  .theme-toolbar { justify-content:center; }
+}
